@@ -1,0 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.bx {
+  width: 450px;
+  height: 150px;
+  background-color: tomato;
+  border-width: 20px;
+  border-top: dotted;
+  border-bottom: double;
+  border-right: groove;
+  border-left: dashed;
+  border-right-color: rgb(79, 163, 241);
+  margin: auto;
+  margin-top: 20px;
+}
